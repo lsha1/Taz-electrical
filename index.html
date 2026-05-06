@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrician Kingston &amp; Hobart | Taz Electrical Pty Ltd</title>
+  <meta name="description" content="Taz Electrical — licensed electricians based in Kingston, servicing Hobart and greater Tasmania. 20+ years experience in residential &amp; commercial electrical work, EV charging, heating &amp; cooling. Call 0417 747 752.">
+  <meta name="keywords" content="electrician Kingston TAS, electrician Hobart, electrical contractor Tasmania, electrical repairs Kingston, electrical installations Hobart, EV charging installer Tasmania, licensed electrician Hobart">
+  <link rel="canonical" href="https://tazelectrical.com.au/">
+  <link rel="icon" href="https://tazelectrical.com.au/wp-content/uploads/2023/07/website-logo.png" type="image/png">
+  <meta property="og:title" content="Taz Electrical | Electrician Kingston &amp; Hobart, Tasmania">
+  <meta property="og:description" content="Licensed electricians serving Kingston, Hobart &amp; greater Tasmania. 20+ years. 5.0★ Google rating.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white:        #FFFFFF;
+      --off-white:    #F6F5F0;
+      --light:        #EDECE7;
+      --black:        #0C0C0A;
+      --dark:         #1C1C1A;
+      --text:         #1A1A18;
+      --text-mid:     #4A4A48;
+      --text-dim:     #888884;
+      --yellow:       #F5C518;
+      --yellow-dk:    #D4A800;
+      --yellow-bg:    rgba(245,197,24,0.10);
+      --yellow-bdr:   rgba(245,197,24,0.35);
+      --border:       rgba(0,0,0,0.08);
+      --border-md:    rgba(0,0,0,0.14);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    /* ── HEADING FONT ── */
+    h1, h2, h3, .hf {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    /* ── BUTTONS ── */
+    .btn-yellow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--yellow); color: var(--black);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 17px; font-weight: 800; letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 12px 26px; border-radius: 6px; border: none; cursor: pointer;
+      transition: background .2s, transform .15s;
+    }
+    .btn-yellow:hover { background: var(--yellow-dk); transform: translateY(-1px); }
+
+    .btn-black {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--black); color: var(--white);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 17px; font-weight: 800; letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 12px 26px; border-radius: 6px; border: none; cursor: pointer;
+      transition: background .2s, transform .15s;
+    }
+    .btn-black:hover { background: var(--dark); transform: translateY(-1px); }
+
+    .btn-form {
+      width: 100%; display: block;
+      background: var(--yellow); color: var(--black);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 20px; font-weight: 900; letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 15px; border-radius: 6px; border: none; cursor: pointer;
+      transition: background .2s;
+    }
+    .btn-form:hover { background: var(--yellow-dk); }
+
+    .btn-form-inv {
+      width: 100%; display: block;
+      background: var(--yellow); color: var(--black);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 20px; font-weight: 900; letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 15px; border-radius: 6px; border: none; cursor: pointer;
+      transition: background .2s;
+    }
+    .btn-form-inv:hover { background: var(--yellow-dk); }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 200;
+      background: var(--white);
+      border-bottom: 2px solid var(--black);
+      height: 72px; display: flex; align-items: center; padding: 0 40px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .nav-inner {
+      width: 100%; max-width: 1240px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-links { display: flex; list-style: none; gap: 28px; }
+    .nav-links a {
+      color: var(--text-mid); font-size: 15px; font-weight: 600;
+      letter-spacing: 0.01em; transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--black); }
+    .nav-right { display: flex; align-items: center; gap: 16px; }
+    .nav-phone {
+      color: var(--black); font-family: 'Barlow Condensed', sans-serif;
+      font-size: 19px; font-weight: 800; letter-spacing: 0.02em;
+      transition: color .2s;
+    }
+    .nav-phone:hover { color: var(--yellow-dk); }
+
+    /* ── HERO ── */
+    .hero { min-height: calc(100vh - 72px); position: relative; display: flex; align-items: center; }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('https://tazelectrical.com.au/wp-content/uploads/2025/09/1.png');
+      background-size: cover; background-position: center 30%;
+      filter: brightness(0.18) saturate(0.7);
+    }
+    .hero-gradient {
+      position: absolute; inset: 0;
+      background: linear-gradient(105deg, rgba(12,12,10,0.95) 42%, rgba(12,12,10,0.60) 100%);
+    }
+    /* yellow glow accent */
+    .hero-glow {
+      position: absolute; bottom: -60px; left: -60px;
+      width: 480px; height: 480px;
+      background: radial-gradient(circle, rgba(245,197,24,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      width: 100%; max-width: 1240px; margin: 0 auto;
+      padding: 80px 40px;
+      display: grid; grid-template-columns: 1fr 420px;
+      gap: 64px; align-items: center;
+    }
+
+    /* eyebrow */
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(245,197,24,0.12); border: 1px solid var(--yellow-bdr);
+      color: var(--yellow); font-size: 12px; font-weight: 700;
+      font-family: 'Barlow', sans-serif;
+      letter-spacing: 0.10em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 4px; margin-bottom: 22px;
+    }
+
+    .hero-h1 {
+      font-size: clamp(52px, 6.5vw, 82px);
+      font-weight: 900; line-height: 0.98;
+      letter-spacing: -0.01em;
+      margin-bottom: 22px; color: var(--white);
+      text-transform: uppercase;
+    }
+    .hero-h1 .accent { color: var(--yellow); }
+
+    .hero-sub {
+      font-size: 18px; color: rgba(255,255,255,0.75);
+      line-height: 1.65; margin-bottom: 40px; max-width: 520px;
+      font-weight: 400;
+    }
+
+    .hero-trust { display: flex; flex-direction: column; gap: 12px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 20px; }
+    .t-item {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.70);
+    }
+    .t-item svg { color: var(--yellow); flex-shrink: 0; }
+
+    /* ── HERO FORM (light card) ── */
+    .hero-form-card {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+    }
+    .form-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 26px; font-weight: 900; color: var(--black);
+      text-transform: uppercase; letter-spacing: 0.01em;
+      margin-bottom: 4px;
+    }
+    .form-sub { font-size: 13px; color: var(--text-dim); margin-bottom: 22px; font-weight: 500; }
+    .form-group { margin-bottom: 13px; }
+    .form-group label {
+      display: block; font-size: 11px; font-weight: 700;
+      color: var(--text-mid); letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 5px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%; background: var(--off-white);
+      border: 1.5px solid var(--border-md); border-radius: 5px;
+      color: var(--black); font-size: 15px; font-family: 'Barlow', sans-serif;
+      padding: 11px 13px; outline: none;
+      transition: border-color .2s, background .2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--yellow-dk); background: #fff;
+      box-shadow: 0 0 0 3px rgba(245,197,24,0.15);
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: #bbb; }
+    .form-group select { appearance: none; -webkit-appearance: none; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 36px; }
+    .form-group textarea { resize: vertical; min-height: 76px; }
+    .form-note { text-align: center; font-size: 12px; color: var(--text-dim); margin-top: 10px; }
+    .form-success { display: none; text-align: center; padding: 24px 0; }
+    .form-success svg { margin: 0 auto 14px; color: var(--yellow-dk); }
+    .form-success h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; font-weight: 900; text-transform: uppercase; margin-bottom: 8px; }
+    .form-success p { font-size: 14px; color: var(--text-dim); }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--black);
+      padding: 24px 40px;
+    }
+    .trust-bar-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 24px; flex-wrap: wrap;
+    }
+    .tb-item { text-align: center; flex: 1; min-width: 110px; }
+    .tb-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 30px; font-weight: 900; color: var(--yellow);
+      line-height: 1; letter-spacing: 0.01em;
+    }
+    .tb-label { font-size: 12px; color: rgba(255,255,255,0.55); margin-top: 4px; font-weight: 500; }
+    .tb-div { width: 1px; height: 36px; background: rgba(255,255,255,0.12); flex-shrink: 0; }
+
+    /* ── SECTION BASE ── */
+    .section { padding: 96px 40px; }
+    .section-inner { max-width: 1240px; margin: 0 auto; }
+    .section-label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--yellow-dk);
+      text-align: center; margin-bottom: 8px;
+    }
+    .section-rule {
+      width: 48px; height: 4px; background: var(--yellow);
+      border-radius: 2px; margin: 0 auto 16px;
+    }
+    .section-title {
+      font-size: clamp(32px,4.2vw,52px); font-weight: 900;
+      text-align: center; line-height: 1.08;
+      letter-spacing: -0.01em; margin-bottom: 14px;
+      text-transform: uppercase; color: var(--black);
+    }
+    .section-title-light { color: var(--white); }
+    .section-desc {
+      text-align: center; color: var(--text-dim); font-size: 16px;
+      max-width: 580px; margin: 0 auto 56px; line-height: 1.65;
+    }
+    .section-desc-light { color: rgba(255,255,255,0.60); }
+
+    /* ── SERVICES ── */
+    .services-bg { background: var(--white); }
+    .services-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 24px; }
+    .service-card {
+      background: var(--white); border: 2px solid var(--border);
+      border-radius: 10px; overflow: hidden;
+      transition: border-color .25s, transform .25s, box-shadow .25s;
+    }
+    .service-card:hover {
+      border-color: var(--yellow); transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.10);
+    }
+    .service-card-img { width: 100%; height: 210px; object-fit: cover; }
+    .service-card-body { padding: 28px 28px 30px; }
+    .service-icon-wrap {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; background: var(--yellow-bg);
+      border: 1.5px solid var(--yellow-bdr); border-radius: 8px;
+      color: var(--yellow-dk); margin-bottom: 14px;
+    }
+    .service-card-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 26px; font-weight: 900; text-transform: uppercase;
+      letter-spacing: 0.01em; color: var(--black); margin-bottom: 10px;
+    }
+    .service-card-desc { font-size: 14px; color: var(--text-mid); line-height: 1.65; margin-bottom: 18px; }
+    .service-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .stag {
+      background: var(--off-white); border: 1.5px solid var(--border-md);
+      color: var(--text-mid); font-size: 12px; font-weight: 600;
+      padding: 4px 11px; border-radius: 4px;
+    }
+
+    /* ── ABOUT ── */
+    .about-bg { background: var(--off-white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .about-img-wrap { border-radius: 10px; overflow: hidden; position: relative; box-shadow: 0 16px 48px rgba(0,0,0,0.14); }
+    .about-img-wrap img { width: 100%; height: 460px; object-fit: cover; }
+    .about-badge {
+      position: absolute; bottom: 20px; right: 20px;
+      background: var(--yellow); border-radius: 8px;
+      padding: 14px 20px; text-align: center;
+    }
+    .about-badge-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 32px; font-weight: 900; color: var(--black); line-height: 1;
+    }
+    .about-badge-label { font-size: 12px; font-weight: 700; color: var(--black); margin-top: 2px; }
+    .about-label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--yellow-dk); margin-bottom: 12px;
+    }
+    .about-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(32px,3.8vw,48px); font-weight: 900; text-transform: uppercase;
+      line-height: 1.05; letter-spacing: -0.01em; color: var(--black); margin-bottom: 20px;
+    }
+    .about-text { color: var(--text-mid); font-size: 16px; line-height: 1.75; margin-bottom: 14px; }
+    .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 32px; }
+    .about-stat {
+      background: var(--white); border: 2px solid var(--border);
+      border-radius: 8px; padding: 18px;
+    }
+    .about-stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 30px; font-weight: 900; color: var(--yellow-dk); line-height: 1;
+    }
+    .about-stat-label { font-size: 13px; color: var(--text-dim); margin-top: 4px; font-weight: 500; }
+
+    /* ── GALLERY ── */
+    .gallery-bg { background: var(--white); }
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      grid-template-rows: 240px 240px; gap: 16px;
+    }
+    .g-item { border-radius: 8px; overflow: hidden; position: relative; }
+    .g-item.tall { grid-row: span 2; }
+    .g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; min-height: 100%; }
+    .g-item:hover img { transform: scale(1.05); }
+    .g-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(12,12,10,0.55) 0%, transparent 55%);
+      opacity: 0; transition: opacity .3s;
+    }
+    .g-item:hover .g-overlay { opacity: 1; }
+
+    /* ── REVIEWS ── */
+    .reviews-bg { background: var(--off-white); }
+    .reviews-head { display: flex; justify-content: center; margin-bottom: 52px; }
+    .g-rating {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--black); border-radius: 6px; padding: 10px 22px;
+    }
+    .g-stars { color: var(--yellow); font-size: 18px; letter-spacing: 2px; }
+    .g-score { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 900; color: var(--white); }
+    .g-count { font-size: 13px; color: rgba(255,255,255,0.55); font-weight: 500; }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+    .review-card {
+      background: var(--white); border: 2px solid var(--border);
+      border-radius: 10px; padding: 28px;
+      display: flex; flex-direction: column;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .review-card:hover { border-color: var(--yellow); box-shadow: 0 8px 28px rgba(0,0,0,0.08); }
+    .review-stars { color: var(--yellow); font-size: 16px; letter-spacing: 2px; margin-bottom: 14px; }
+    .review-text { font-size: 15px; color: var(--text-mid); line-height: 1.68; font-style: italic; flex: 1; margin-bottom: 22px; }
+    .review-author { font-size: 15px; font-weight: 700; color: var(--black); }
+    .review-meta { font-size: 12px; color: var(--text-dim); margin-top: 3px; }
+
+    /* ── AREAS ── */
+    .areas-bg { background: var(--white); }
+    .areas-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 40px; }
+    .area-pill {
+      background: var(--off-white); border: 1.5px solid var(--border-md);
+      color: var(--text-mid); font-size: 14px; font-weight: 600;
+      padding: 9px 20px; border-radius: 5px;
+      transition: border-color .2s, color .2s, background .2s;
+    }
+    .area-pill:hover { border-color: var(--yellow); color: var(--black); background: var(--yellow-bg); }
+
+    /* ── BOTTOM FORM (dark) ── */
+    .bottom-form-bg { background: var(--black); }
+    .bottom-form-wrap {
+      max-width: 800px; margin: 0 auto;
+      background: var(--dark); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; padding: 56px 52px;
+    }
+    .bfg { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
+    .bfg .full { grid-column: span 2; }
+    .bfg .form-group label {
+      font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.45);
+      letter-spacing: 0.08em; text-transform: uppercase; display: block; margin-bottom: 5px;
+    }
+    .bfg .form-group input,
+    .bfg .form-group select,
+    .bfg .form-group textarea {
+      width: 100%; background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.10); border-radius: 5px;
+      color: var(--white); font-size: 15px; font-family: 'Barlow', sans-serif;
+      padding: 12px 14px; outline: none; transition: border-color .2s, background .2s;
+    }
+    .bfg .form-group input::placeholder,
+    .bfg .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+    .bfg .form-group input:focus,
+    .bfg .form-group select:focus,
+    .bfg .form-group textarea:focus {
+      border-color: var(--yellow); background: rgba(245,197,24,0.05);
+      box-shadow: 0 0 0 3px rgba(245,197,24,0.10);
+    }
+    .bfg .form-group select {
+      appearance: none; -webkit-appearance: none; cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 12px center; padding-right: 36px;
+    }
+    .bfg .form-group select option { background: #1c1c1a; }
+    .bfg .form-group textarea { resize: vertical; min-height: 120px; }
+    .bfg-note { text-align: center; font-size: 13px; color: rgba(255,255,255,0.35); margin-top: 14px; }
+
+    /* ── FOOTER ── */
+    footer { background: #070705; border-top: 3px solid var(--yellow); padding: 56px 40px 32px; }
+    .footer-inner { max-width: 1240px; margin: 0 auto; }
+    .footer-top {
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px;
+      padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 32px;
+    }
+    .footer-logo img { height: 32px; margin-bottom: 18px; }
+    .footer-desc { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.7; max-width: 280px; }
+    .footer-social { display: flex; gap: 10px; margin-top: 20px; }
+    .footer-social a {
+      width: 38px; height: 38px; border-radius: 6px;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.45); transition: background .2s, color .2s, border-color .2s;
+    }
+    .footer-social a:hover { background: var(--yellow); color: var(--black); border-color: var(--yellow); }
+    .footer-col-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px; font-weight: 900; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--white); margin-bottom: 18px;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { color: rgba(255,255,255,0.45); font-size: 14px; transition: color .2s; }
+    .footer-links a:hover { color: var(--yellow); }
+    .footer-contact { display: flex; flex-direction: column; gap: 12px; }
+    .footer-ci { display: flex; align-items: flex-start; gap: 10px; color: rgba(255,255,255,0.45); font-size: 14px; line-height: 1.5; }
+    .footer-ci a { color: inherit; transition: color .2s; }
+    .footer-ci a:hover { color: var(--yellow); }
+    .footer-ci svg { flex-shrink: 0; margin-top: 2px; color: var(--yellow); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .footer-copy, .footer-lic { font-size: 13px; color: rgba(255,255,255,0.30); }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" aria-label="Taz Electrical Home">
+      <img src="https://tazelectrical.com.au/wp-content/uploads/2023/07/website-logo.png" alt="Taz Electrical Pty Ltd" style="height:36px;width:auto;">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Our Work</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:+61417747752">0417 747 752</a>
+      <a class="btn-yellow" href="#contact">Get a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-bg"></div>
+  <div class="hero-gradient"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+
+    <div class="hero-text">
+      <div class="hero-eyebrow">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Licensed Electricians &middot; Kingston &amp; Hobart, TAS
+      </div>
+      <h1 class="hero-h1">
+        Your Local<br>
+        <span class="accent">Electrician</span><br>
+        in South Tassie
+      </h1>
+      <p class="hero-sub">
+        Taz Electrical has been keeping homes and businesses powered across Kingston, Hobart, and greater Tasmania for over 20 years. Qualified, reliable, and genuinely local.
+      </p>
+      <div class="hero-trust">
+        <div class="trust-row">
+          <div class="t-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            20+ Years Experience
+          </div>
+          <div class="t-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Fully Licensed &amp; Insured
+          </div>
+          <div class="t-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            5.0&#9733; Google Rating
+          </div>
+        </div>
+        <div class="trust-row">
+          <div class="t-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Mon&ndash;Fri, 7am&ndash;4pm
+          </div>
+          <div class="t-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            Residential &amp; Commercial
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Form -->
+    <div class="hero-form-card">
+      <div id="hero-form-body">
+        <div class="form-title">Free Quote</div>
+        <div class="form-sub">We'll get back to you within one business day.</div>
+        <form id="hero-form" novalidate>
+          <div class="form-group">
+            <label for="h-name">Your Name</label>
+            <input type="text" id="h-name" name="name" placeholder="Jane Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="h-phone">Phone Number</label>
+            <input type="tel" id="h-phone" name="phone" placeholder="04XX XXX XXX" required>
+          </div>
+          <div class="form-group">
+            <label for="h-type">Type of Job</label>
+            <select id="h-type" name="job_type" required>
+              <option value="" disabled selected>Select a service&hellip;</option>
+              <option>Electrical Repairs</option>
+              <option>New Electrical Installation</option>
+              <option>Switchboard Upgrade / Replacement</option>
+              <option>Lighting Installation</option>
+              <option>EV Charging Station</option>
+              <option>Heating &amp; Cooling</option>
+              <option>Data &amp; Communications / Security</option>
+              <option>Electrical Safety Inspection</option>
+              <option>New Home / Build / Shed</option>
+              <option>Commercial Electrical Work</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="h-details">Brief Details</label>
+            <textarea id="h-details" name="details" placeholder="Tell us a little about what you need&hellip;"></textarea>
+          </div>
+          <button type="submit" class="btn-form">Request My Free Quote &rarr;</button>
+        </form>
+        <p class="form-note">No obligation &middot; We'll call you back</p>
+      </div>
+      <div class="form-success" id="hero-success">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+        <h3>Thanks &mdash; We'll Be in Touch!</h3>
+        <p>One of our team will call you back within one business day.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═══ -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="tb-item">
+      <div class="tb-num">20+</div>
+      <div class="tb-label">Years in Business</div>
+    </div>
+    <div class="tb-div"></div>
+    <div class="tb-item">
+      <div class="tb-num">5.0&#9733;</div>
+      <div class="tb-label">Google Rating</div>
+    </div>
+    <div class="tb-div"></div>
+    <div class="tb-item">
+      <div class="tb-num">100%</div>
+      <div class="tb-label">Licensed &amp; Insured</div>
+    </div>
+    <div class="tb-div"></div>
+    <div class="tb-item">
+      <div class="tb-num" style="font-size:22px;">Res &amp; Com</div>
+      <div class="tb-label">Residential &amp; Commercial</div>
+    </div>
+    <div class="tb-div"></div>
+    <div class="tb-item">
+      <div class="tb-num">TAS</div>
+      <div class="tb-label">Locally Based &amp; Operated</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="section services-bg" id="services">
+  <div class="section-inner">
+    <p class="section-label">What We Do</p>
+    <div class="section-rule"></div>
+    <h2 class="section-title">Electrical Services in Kingston &amp; Hobart</h2>
+    <p class="section-desc">From a single power point to a full commercial fit-out &mdash; residential, commercial, or anything in between.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <img class="service-card-img" src="https://tazelectrical.com.au/wp-content/gallery/residential/Residential-Lighting-by-Taz-Electrical.jpg" alt="Residential electrical work by Taz Electrical" loading="lazy">
+        <div class="service-card-body">
+          <div class="service-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="service-card-title">Residential Electrical</h3>
+          <p class="service-card-desc">Qualified electricians for your home &mdash; from a small repair to a new build or full rewire. We turn up on time and leave the place tidy.</p>
+          <div class="service-tags">
+            <span class="stag">Repairs &amp; Faults</span>
+            <span class="stag">New Homes &amp; Sheds</span>
+            <span class="stag">Lighting</span>
+            <span class="stag">Switchboards</span>
+            <span class="stag">Smoke Detectors</span>
+            <span class="stag">Rewiring</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img class="service-card-img" src="https://tazelectrical.com.au/wp-content/gallery/commercial/commercial-store-front-Medium.jpg" alt="Commercial electrical work by Taz Electrical" loading="lazy">
+        <div class="service-card-body">
+          <div class="service-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </div>
+          <h3 class="service-card-title">Commercial Electrical</h3>
+          <p class="service-card-desc">Fit-outs, upgrades, maintenance contracts, and fast repairs for businesses across greater Hobart. Minimal disruption to your operations.</p>
+          <div class="service-tags">
+            <span class="stag">Installations</span>
+            <span class="stag">Maintenance Contracts</span>
+            <span class="stag">Switchboard Upgrades</span>
+            <span class="stag">Thermal Imaging</span>
+            <span class="stag">Fault Diagnosis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img class="service-card-img" src="https://tazelectrical.com.au/wp-content/uploads/2022/11/316433219_804327473996230_6687046253373095926_n-225x300.jpg" alt="EV charging installation by Taz Electrical" loading="lazy" style="object-position:center top;">
+        <div class="service-card-body">
+          <div class="service-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="service-card-title">EV Charging Installation</h3>
+          <p class="service-card-desc">Faster charging at home or work. We've installed chargers for Tesla, Hyundai, BYD, Porsche, Volvo and more &mdash; from 1kW single-phase to 20kW three-phase.</p>
+          <div class="service-tags">
+            <span class="stag">Home EV Chargers</span>
+            <span class="stag">Commercial Charging</span>
+            <span class="stag">Wall Box</span>
+            <span class="stag">Tesla</span>
+            <span class="stag">Zappi</span>
+            <span class="stag">NHP / Delta</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img class="service-card-img" src="https://tazelectrical.com.au/wp-content/gallery/residential/New-Residential-Electrical-work-by-Taz-Electrical.jpg" alt="Heating and cooling by Taz Electrical" loading="lazy">
+        <div class="service-card-body">
+          <div class="service-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/></svg>
+          </div>
+          <h3 class="service-card-title">Heating &amp; Cooling</h3>
+          <p class="service-card-desc">Stay comfortable year-round. We supply and install heating and cooling systems &mdash; properly wired, up to code, and built for a Tasmanian winter.</p>
+          <div class="service-tags">
+            <span class="stag">Split Systems</span>
+            <span class="stag">Supply &amp; Install</span>
+            <span class="stag">Residential</span>
+            <span class="stag">Commercial</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="section about-bg" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <img src="https://tazelectrical.com.au/wp-content/gallery/commercial/truck-bruny-commercial-Medium-e1514957657123.jpg" alt="Taz Electrical team on site in Tasmania" loading="lazy">
+        <div class="about-badge">
+          <div class="about-badge-num">20+</div>
+          <div class="about-badge-label">Years Serving<br>Tasmania</div>
+        </div>
+      </div>
+      <div>
+        <p class="about-label">About Taz Electrical</p>
+        <h2 class="about-title">Tasmanian-Based,<br>Properly Qualified</h2>
+        <p class="about-text">Taz Electrical is a locally owned and operated electrical contracting business, based in Huntingfield and serving Kingston, Hobart, and the wider region. We've been doing this for over 20 years &mdash; which means we've seen most things, and we know how to sort them out.</p>
+        <p class="about-text">Our team of qualified electricians takes pride in doing the job right the first time. You'll get straight answers, a fair price, and we'll leave the site clean and tidy when we're done. No drama, no surprises.</p>
+        <p class="about-text">We work with homeowners, builders, property managers, and businesses of all sizes &mdash; from a small wiring repair to a large commercial installation.</p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat-num">5.0&#9733;</div>
+            <div class="about-stat-label">Google Rating &middot; 16 reviews</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">20+</div>
+            <div class="about-stat-label">Years in the industry</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">Res &amp; Com</div>
+            <div class="about-stat-label">Residential &amp; commercial</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">Kingston</div>
+            <div class="about-stat-label">Locally based, South Tassie</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section class="section gallery-bg" id="gallery">
+  <div class="section-inner">
+    <p class="section-label">Our Work</p>
+    <div class="section-rule"></div>
+    <h2 class="section-title">Electrical Work Across Tasmania</h2>
+    <p class="section-desc">A sample of residential and commercial electrical work completed across Kingston, Hobart, and surrounding areas.</p>
+    <div class="gallery-grid">
+      <div class="g-item tall">
+        <img src="https://tazelectrical.com.au/wp-content/gallery/commercial/bruny-switch-board-1-commercial-Medium.jpg" alt="Commercial switchboard installation, Taz Electrical" loading="lazy">
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item">
+        <img src="https://tazelectrical.com.au/wp-content/gallery/residential/Cambridge-residential-work-by-Taz-Electrical.jpg" alt="Residential electrical work Cambridge TAS" loading="lazy">
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item">
+        <img src="https://tazelectrical.com.au/wp-content/gallery/residential/lighting-residential-Medium-e1514973753154.jpg" alt="Residential lighting installation" loading="lazy">
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item">
+        <img src="https://tazelectrical.com.au/wp-content/gallery/residential/under-tile-2-Medium.jpg" alt="Under-tile electrical work by Taz Electrical" loading="lazy">
+        <div class="g-overlay"></div>
+      </div>
+      <div class="g-item">
+        <img src="https://tazelectrical.com.au/wp-content/uploads/2024/03/Screenshot-2024-03-30-073710-sm-226x300.png" alt="EV charging installation Tasmania" loading="lazy">
+        <div class="g-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ REVIEWS ═══ -->
+<section class="section reviews-bg" id="reviews">
+  <div class="section-inner">
+    <p class="section-label">Google Reviews</p>
+    <div class="section-rule"></div>
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="reviews-head">
+      <div class="g-rating">
+        <span class="g-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span class="g-score">5.0</span>
+        <span class="g-count">&middot; 16 Google Reviews</span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">&ldquo;Communication was flawless from initial query to completion of job and invoicing. Turned up on time, tidy and ready to work. Suggestions made were very helpful. New downlights sourced and installed to replace older type.&rdquo;</p>
+        <div class="review-author">Tina Holvey</div>
+        <div class="review-meta">Google Review &middot; 3 months ago</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">&ldquo;Needed a pendant light installed. Mitch was responsive and efficient. Experienced, professional and good advice. Recommend highly.&rdquo;</p>
+        <div class="review-author">Annabel Ozimec</div>
+        <div class="review-meta">Google Review &middot; Local Guide</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">&ldquo;The work was carried out quickly and the job was excellent. The boys were ever so helpful and answered all my questions &mdash; fantastic job.&rdquo;</p>
+        <div class="review-author">Verified Customer</div>
+        <div class="review-meta">Google Review &middot; Kingston, TAS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICE AREAS ═══ -->
+<section class="section areas-bg" id="areas">
+  <div class="section-inner">
+    <p class="section-label">Where We Work</p>
+    <div class="section-rule"></div>
+    <h2 class="section-title">Serving Greater Hobart &amp; Beyond</h2>
+    <p class="section-desc">Based in Huntingfield, we service Kingston and the surrounding region. Not sure if we cover your area? Give us a call.</p>
+    <div class="areas-list">
+      <span class="area-pill">Kingston</span>
+      <span class="area-pill">Hobart</span>
+      <span class="area-pill">Huntingfield</span>
+      <span class="area-pill">Blackmans Bay</span>
+      <span class="area-pill">Huonville</span>
+      <span class="area-pill">Margate</span>
+      <span class="area-pill">Taroona</span>
+      <span class="area-pill">Sandy Bay</span>
+      <span class="area-pill">Glenorchy</span>
+      <span class="area-pill">Moonah</span>
+      <span class="area-pill">Bellerive</span>
+      <span class="area-pill">Cambridge</span>
+      <span class="area-pill">Rosny Park</span>
+      <span class="area-pill">Bruny Island</span>
+      <span class="area-pill">Channel Region</span>
+      <span class="area-pill">Greater Tasmania</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT FORM ═══ -->
+<section class="section bottom-form-bg" id="contact">
+  <div class="section-inner">
+    <p class="section-label" style="color:rgba(245,197,24,0.7);">Get in Touch</p>
+    <div class="section-rule"></div>
+    <h2 class="section-title section-title-light">Request a Quote or Book a Job</h2>
+    <p class="section-desc section-desc-light">Fill in the form and one of our team will be in touch within one business day. Prefer to call? Ring us on <a href="tel:+61417747752" style="color:var(--yellow);font-weight:700;">0417 747 752</a>.</p>
+
+    <div class="bottom-form-wrap">
+      <div id="bottom-form-body">
+        <form id="bottom-form" novalidate>
+          <div class="bfg">
+            <div class="form-group">
+              <label for="b-fname">First Name</label>
+              <input type="text" id="b-fname" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label for="b-lname">Last Name</label>
+              <input type="text" id="b-lname" placeholder="Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="b-phone">Phone Number</label>
+              <input type="tel" id="b-phone" placeholder="04XX XXX XXX" required>
+            </div>
+            <div class="form-group">
+              <label for="b-email">Email Address</label>
+              <input type="email" id="b-email" placeholder="jane@example.com">
+            </div>
+            <div class="form-group full">
+              <label for="b-address">Property Address</label>
+              <input type="text" id="b-address" placeholder="123 Example St, Kingston TAS 7050">
+            </div>
+            <div class="form-group">
+              <label for="b-type">Type of Work</label>
+              <select id="b-type" required>
+                <option value="" disabled selected>Select a service&hellip;</option>
+                <option>Electrical Repairs</option>
+                <option>New Electrical Installation</option>
+                <option>Switchboard Upgrade / Replacement</option>
+                <option>Lighting Installation</option>
+                <option>EV Charging Station</option>
+                <option>Heating &amp; Cooling</option>
+                <option>Data &amp; Communications / Security</option>
+                <option>Electrical Safety Inspection</option>
+                <option>New Home / Build / Shed</option>
+                <option>Commercial Electrical Work</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="b-timing">When Do You Need It?</label>
+              <select id="b-timing">
+                <option value="" disabled selected>Select timeframe&hellip;</option>
+                <option>As soon as possible</option>
+                <option>Within the next 2 weeks</option>
+                <option>Within the next month</option>
+                <option>Planning ahead (1&ndash;3 months)</option>
+                <option>Just getting a price</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="b-details">Tell Us About the Job</label>
+              <textarea id="b-details" placeholder="Describe what you need done &mdash; the more detail the better."></textarea>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn-form-inv">Send My Enquiry &rarr;</button>
+            </div>
+          </div>
+        </form>
+        <p class="bfg-note">We'll get back to you within one business day. No obligation.</p>
+      </div>
+      <div class="form-success" id="bottom-success" style="padding:40px 0;">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:900;text-transform:uppercase;color:var(--white);margin-bottom:10px;">Enquiry Received &mdash; Thanks!</h3>
+        <p style="color:rgba(255,255,255,0.50);font-size:15px;">We'll be in touch within one business day.<br>Or call us on <a href="tel:+61417747752" style="color:var(--yellow);">0417 747 752</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><img src="https://tazelectrical.com.au/wp-content/uploads/2023/07/website-logo.png" alt="Taz Electrical Pty Ltd"></div>
+        <p class="footer-desc">Locally owned electrical contractors serving Kingston, Hobart, and greater Tasmania for over 20 years. Residential, commercial, EV charging, and heating &amp; cooling.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/tazelec/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/tazelectrical/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="tel:+61417747752" aria-label="Phone">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.63A2 2 0 0 1 3.72 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l1.63-1.63a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Services</p>
+        <ul class="footer-links">
+          <li><a href="#services">Residential Electrical</a></li>
+          <li><a href="#services">Commercial Electrical</a></li>
+          <li><a href="#services">EV Charging Installation</a></li>
+          <li><a href="#services">Heating &amp; Cooling</a></li>
+          <li><a href="#services">Switchboard Upgrades</a></li>
+          <li><a href="#services">Lighting Installation</a></li>
+          <li><a href="#services">Data &amp; Communications</a></li>
+          <li><a href="#services">Safety Inspections</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Contact</p>
+        <div class="footer-contact">
+          <div class="footer-ci">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.63A2 2 0 0 1 3.72 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l1.63-1.63a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+61417747752">0417 747 752</a>
+          </div>
+          <div class="footer-ci">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Unit 3/61 Patriarch Dr,<br>Huntingfield TAS 7055</span>
+          </div>
+          <div class="footer-ci">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon&ndash;Fri: 7:00am &ndash; 4:00pm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Taz Electrical Pty Ltd &middot; All rights reserved</p>
+      <p class="footer-lic">Licensed Electrical Contractor &middot; Tasmania</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('hero-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('hero-form-body').style.display = 'none';
+    document.getElementById('hero-success').style.display = 'block';
+  });
+  document.getElementById('bottom-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('bottom-form-body').style.display = 'none';
+    document.getElementById('bottom-success').style.display = 'block';
+  });
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.style.color = link.getAttribute('href') === '#' + entry.target.id
+            ? 'var(--black)' : '';
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>
